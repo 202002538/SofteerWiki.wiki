@@ -1,8 +1,8 @@
-### W0
+### ✏️ Week0
 * [0102 목](https://github.com/202002538/SofteerWiki/wiki/0102-%EB%AA%A9)
 * [0103 금](https://github.com/202002538/SofteerWiki/wiki/0103-%EA%B8%88)
 
-### W1
+### ✏️ Week1
 * [0106 월](https://github.com/202002538/SofteerWiki/wiki/0106-%EC%9B%94)
 * [0107 화](https://github.com/202002538/SofteerWiki/wiki/0107-%ED%99%94)
 * [0108 수](https://github.com/202002538/SofteerWiki/wiki/0108-%EC%88%98)
