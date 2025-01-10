@@ -7,3 +7,6 @@
 * [0107 화](https://github.com/202002538/SofteerWiki/wiki/0107-%ED%99%94)
 * [0108 수](https://github.com/202002538/SofteerWiki/wiki/0108-%EC%88%98)
 * [0109 목](https://github.com/202002538/SofteerWiki/wiki/0109-%EB%AA%A9)
+* [0110 금](https://github.com/202002538/SofteerWiki/wiki/0110-%EA%B8%88)
+
+### ✏️ Week2
