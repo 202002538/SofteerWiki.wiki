@@ -10,3 +10,4 @@
 * [0110 금](https://github.com/202002538/SofteerWiki/wiki/0110-%EA%B8%88)
 
 ### ✏️ Week2
+* [0113 월](https://github.com/202002538/SofteerWiki/wiki/0113-%EC%9B%94)
