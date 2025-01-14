@@ -11,3 +11,4 @@
 
 ### ✏️ Week2
 * [0113 월](https://github.com/202002538/SofteerWiki/wiki/0113-%EC%9B%94)
+* [0114 화](https://github.com/202002538/SofteerWiki/wiki/0114-%ED%99%94)
