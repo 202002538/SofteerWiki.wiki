@@ -21,3 +21,4 @@
 * [0121 화](https://github.com/202002538/SofteerWiki/wiki/0121-%ED%99%94)
 * [0122 수](https://github.com/202002538/SofteerWiki/wiki/0122-%EC%88%98)
 * [0123 목](https://github.com/202002538/SofteerWiki/wiki/0123-%EB%AA%A9)
+* [0124 금](https://github.com/202002538/SofteerWiki/wiki/0124-%EA%B8%88)
