@@ -26,3 +26,4 @@
 ### ✏️ Week4
 * [0127 월](https://github.com/202002538/SofteerWiki/wiki/0127-%EC%9B%94)
 * [0128 화](https://github.com/202002538/SofteerWiki/wiki/0128-%ED%99%94)
+* [0129 수](https://github.com/202002538/SofteerWiki/wiki/0129-%EC%88%98)
