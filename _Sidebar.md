@@ -36,3 +36,6 @@
 * [0205 수](https://github.com/202002538/SofteerWiki/wiki/0205-%EC%88%98)
 * [0206 목](https://github.com/202002538/SofteerWiki/wiki/0206-%EB%AA%A9)
 * [0207 금](https://github.com/202002538/SofteerWiki/wiki/0207-%EA%B8%88)
+
+### ✏️ Week6
+* [0210 월](https://github.com/202002538/SofteerWiki/wiki/0210-%EC%9B%94)
