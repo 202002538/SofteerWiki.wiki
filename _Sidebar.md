@@ -39,3 +39,4 @@
 
 ### ✏️ Week6
 * [0210 월](https://github.com/202002538/SofteerWiki/wiki/0210-%EC%9B%94)
+* [0211 화](https://github.com/202002538/SofteerWiki/wiki/0211-%ED%99%94)
