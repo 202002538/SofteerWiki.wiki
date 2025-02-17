@@ -42,3 +42,4 @@
 * [0211 화](https://github.com/202002538/SofteerWiki/wiki/0211-%ED%99%94)
 * [0212 수](https://github.com/202002538/SofteerWiki/wiki/0212-%EC%88%98)
 * [0213 목](https://github.com/202002538/SofteerWiki/wiki/0213-%EB%AA%A9)
+* [0214 금](https://github.com/202002538/SofteerWiki/wiki/0214-%EA%B8%88)
