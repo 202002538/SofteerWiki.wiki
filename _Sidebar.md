@@ -46,3 +46,4 @@
 
 ### ✏️ Week7
 * [0217 월](https://github.com/202002538/SofteerWiki/wiki/0217-%EC%9B%94)
+* [0218 화](https://github.com/202002538/SofteerWiki/wiki/0218-%ED%99%94)
