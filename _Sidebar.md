@@ -49,3 +49,7 @@
 * [0218 화](https://github.com/202002538/SofteerWiki/wiki/0218-%ED%99%94)
 * [0219 수](https://github.com/202002538/SofteerWiki/wiki/0219-%EC%88%98)
 * [0220 목](https://github.com/202002538/SofteerWiki/wiki/0220-%EB%AA%A9)
+* [0221 금](https://github.com/202002538/SofteerWiki/wiki/0221-%EA%B8%88)
+
+### ✏️ Week8
+
