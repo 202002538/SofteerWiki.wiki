@@ -53,3 +53,4 @@
 
 ### ✏️ Week8
 * [0224 월](https://github.com/202002538/SofteerWiki/wiki/0224-%EC%9B%94)
+* [0225 화](https://github.com/202002538/SofteerWiki/wiki/0225-%ED%99%94)
